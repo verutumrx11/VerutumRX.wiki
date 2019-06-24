@@ -1,0 +1,3 @@
+Dynamic Ingredients Added The essential fixings introduced to this enhancement are:- Horny Goat Weed Extract – Acts as a stimulant to manual energy and [Verutum RX](http://www.supplementdiets.com/verutum-rx/) athletic execution Long Jack Extract – Increases stamina and outstanding. And moreover furnishes you with more grounded, harder and less attackable erections Korean Ginseng Powder – Helps to expand your aura capability and intercourse drive Monkey's Head Hericium.
+
+[http://www.supplementdiets.com/verutum-rx/](http://www.supplementdiets.com/verutum-rx/)
